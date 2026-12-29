@@ -1,5 +1,22 @@
 # Comparative Analysis of Machine Learning Algorithms for Hotel Booking Cancellation Prediction
 
+## How to Run
+1. Clone the repository and open the project folder:
+   ```bash
+   git clone https://github.com/mohamshousha768-svg/ML.git
+   cd ML
+   ```
+2. Install the required packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Open `ML_project.ipynb` in Jupyter and run all cells from top to bottom:
+   ```bash
+   jupyter notebook ML_project.ipynb
+   ```
+
+The dataset `hotel_bookings.csv` is already included in the repository, so there is nothing else to download.
+
 ## Project Overview
 This project addresses a real-world binary classification problem: predicting whether a hotel booking will be canceled (`is_canceled`: `0` = Not Canceled, `1` = Canceled) using the **Hotel Bookings** dataset (`hotel_bookings.csv`). Multiple machine learning models are trained, tuned, and compared to identify the most effective approach for this task.
 
